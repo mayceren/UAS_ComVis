@@ -1,0 +1,156 @@
+{
+  "model": "yolo11n.pt",
+  "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "python": "3.12.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.15.0+cpu",
+  "ultralytics": "8.4.220",
+  "opencv": "4.14.0",
+  "numpy": "2.5.4",
+  "device": "cpu",
+  "threads": 6,
+  "imgsz": 640,
+  "rect": true,
+  "quantize": 32,
+  "extraction_threshold": 0.001,
+  "decision_threshold": 0.25,
+  "match_iou": 0.3,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "grid": 10,
+  "ratios": [
+    0.1,
+    0.15,
+    0.2
+  ],
+  "patterns": [
+    "checkerboard",
+    "gray"
+  ],
+  "batch": 4,
+  "objects": [
+    "bottle",
+    "mouse",
+    "book"
+  ],
+  "patch_geometry": "bbox-proportional rectangle",
+  "threshold_analysis": [
+    0.1,
+    0.25,
+    0.4,
+    0.5,
+    0.6,
+    0.75
+  ],
+  "verification_consistent": true,
+  "captures": {
+    "bottle": {
+      "target": "bottle",
+      "timestamp": "2026-11-28T23:49:49.492364+07:00",
+      "camera": "Vivo V21 5G",
+      "camera_source": "1",
+      "width": 1280,
+      "height": 720,
+      "bbox": [
+        491.92828369140625,
+        128.59576416015625,
+        708.1370239257812,
+        677.4137573242188
+      ],
+      "confidence": 0.912524938583374,
+      "image_sha256": "37997fc1d6e21bcc678029c3e7d68d826fb93d03731818937385eca587029eb5",
+      "inference": {
+        "model": "yolo11n.pt",
+        "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+        "python": "3.12.2",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "torch": "2.15.0+cpu",
+        "ultralytics": "8.4.220",
+        "opencv": "4.14.0",
+        "numpy": "2.5.4",
+        "device": "cpu",
+        "threads": 6,
+        "imgsz": 640,
+        "rect": true,
+        "quantize": 32,
+        "extraction_threshold": 0.001,
+        "decision_threshold": 0.25,
+        "match_iou": 0.3,
+        "nms_iou": 0.7,
+        "max_det": 300
+      }
+    },
+    "mouse": {
+      "target": "mouse",
+      "timestamp": "2026-11-28T23:52:13.798077+07:00",
+      "camera": "Vivo V21 5G",
+      "camera_source": "1",
+      "width": 1280,
+      "height": 720,
+      "bbox": [
+        458.9290771484375,
+        113.5787353515625,
+        814.2718505859375,
+        646.0599975585938
+      ],
+      "confidence": 0.8771598935127258,
+      "image_sha256": "58de684e14f48363f75b96691a30a29d69ebd202e845568cb82cd664bf7db951",
+      "inference": {
+        "model": "yolo11n.pt",
+        "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+        "python": "3.12.2",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "torch": "2.15.0+cpu",
+        "ultralytics": "8.4.220",
+        "opencv": "4.14.0",
+        "numpy": "2.5.4",
+        "device": "cpu",
+        "threads": 6,
+        "imgsz": 640,
+        "rect": true,
+        "quantize": 32,
+        "extraction_threshold": 0.001,
+        "decision_threshold": 0.25,
+        "match_iou": 0.3,
+        "nms_iou": 0.7,
+        "max_det": 300
+      }
+    },
+    "book": {
+      "target": "book",
+      "timestamp": "2026-11-29T00:23:17.311880+07:00",
+      "camera": "Vivo V21 5G",
+      "camera_source": "1",
+      "width": 1280,
+      "height": 720,
+      "bbox": [
+        412.05523681640625,
+        69.15350341796875,
+        866.3853149414062,
+        657.4328002929688
+      ],
+      "confidence": 0.5314487218856812,
+      "image_sha256": "1b27bf9af4bfa08a0b876a3d50e31921547513241aee2a0ee3ac83ec23d3ce60",
+      "inference": {
+        "model": "yolo11n.pt",
+        "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+        "python": "3.12.2",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "torch": "2.15.0+cpu",
+        "ultralytics": "8.4.220",
+        "opencv": "4.14.0",
+        "numpy": "2.5.4",
+        "device": "cpu",
+        "threads": 6,
+        "imgsz": 640,
+        "rect": true,
+        "quantize": 32,
+        "extraction_threshold": 0.001,
+        "decision_threshold": 0.25,
+        "match_iou": 0.3,
+        "nms_iou": 0.7,
+        "max_det": 300
+      }
+    }
+  }
+}

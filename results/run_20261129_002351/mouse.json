@@ -1,0 +1,36 @@
+{
+  "target": "mouse",
+  "timestamp": "2026-11-28T23:52:13.798077+07:00",
+  "camera": "Vivo V21 5G",
+  "camera_source": "1",
+  "width": 1280,
+  "height": 720,
+  "bbox": [
+    458.9290771484375,
+    113.5787353515625,
+    814.2718505859375,
+    646.0599975585938
+  ],
+  "confidence": 0.8771598935127258,
+  "image_sha256": "58de684e14f48363f75b96691a30a29d69ebd202e845568cb82cd664bf7db951",
+  "inference": {
+    "model": "yolo11n.pt",
+    "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "ultralytics": "8.4.220",
+    "opencv": "4.14.0",
+    "numpy": "2.5.4",
+    "device": "cpu",
+    "threads": 6,
+    "imgsz": 640,
+    "rect": true,
+    "quantize": 32,
+    "extraction_threshold": 0.001,
+    "decision_threshold": 0.25,
+    "match_iou": 0.3,
+    "nms_iou": 0.7,
+    "max_det": 300
+  }
+}
